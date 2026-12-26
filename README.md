@@ -39,6 +39,5 @@ AI-powered applications.
 Python and Shell automation.
 📫 Connect With Me
 GitHub: @amitdev101
-Email: [Your Professional Email]
 
 Building reliable software. Exploring intelligent systems. Creating meaningful solutions. 🚀

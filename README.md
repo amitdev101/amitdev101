@@ -1,43 +1,47 @@
-Hi, I'm Amit 👋
-Backend Developer | Software Engineer | AI/ML Enthusiast
+# Hi, I'm Amit 👋
 
-Passionate about building robust backend applications, solving engineering challenges, and exploring the intersection of software engineering and artificial intelligence.
+**Backend Developer · Software Engineer · AI/ML Enthusiast**
 
-Building practical software solutions.
-Exploring AI-powered applications.
-Automating workflows and improving developer productivity.
-🚀 Currently Building
+I build robust backend applications, solve engineering challenges, and explore how AI can make software more useful. I’m especially interested in practical AI tools, workflow automation, and developer productivity.
 
-Local LLM Agent Lite
+## 🚀 Current Focus
 
-A lightweight, privacy-focused AI coding agent powered by local LLMs.
+### Local LLM Agent Lite
 
-Local AI inference and model integration.
-AI agents and intelligent workflows.
-AI-assisted software development.
-Developer productivity and automation.
-💻 Technical Skills & Interests
-Languages: Java, Python, Shell Scripting
-Backend: API Development, Application Architecture, Software Engineering
-AI/GenAI: LLMs, Generative AI, AI Agents, Prompt Engineering
-Machine Learning: Deep Learning, TensorFlow, Keras
-Automation: PyAutoGUI, Python Automation
-Tools: Git, GitHub, Open Source
-🌱 Currently Exploring
-Generative AI and LLM-powered applications.
-Local LLM inference and AI agent development.
-Advanced Python and Deep Learning.
-Scalable backend architecture.
-Intelligent automation and developer tools.
-🤝 Let's Collaborate
+A lightweight, privacy-focused AI coding agent powered by local language models.
 
-Always interested in working on:
+- Local AI inference and model integration
+- AI agents and intelligent workflows
+- AI-assisted software development
+- Developer productivity and automation
 
-Backend engineering projects.
-Open-source contributions.
-AI-powered applications.
-Python and Shell automation.
-📫 Connect With Me
-GitHub: @amitdev101
+## 💻 Skills & Interests
 
-Building reliable software. Exploring intelligent systems. Creating meaningful solutions. 🚀
+| Area | Technologies and topics |
+| --- | --- |
+| **Languages** | Java, Python, Shell |
+| **Backend** | API development, application architecture, software engineering |
+| **AI & Generative AI** | LLMs, generative AI, AI agents, prompt engineering |
+| **Machine Learning** | Deep learning, TensorFlow, Keras |
+| **Automation** | PyAutoGUI, Python automation |
+| **Tools** | Git, GitHub, open source |
+
+## 🌱 Currently Exploring
+
+- Generative AI and LLM-powered applications
+- Local LLM inference and AI agent development
+- Advanced Python and deep learning
+- Scalable backend architecture
+- Intelligent automation and developer tools
+
+## 🤝 Collaboration
+
+I’m always interested in collaborating on backend engineering, open-source contributions, AI-powered applications, and Python or Shell automation.
+
+## 📫 Connect
+
+Find me on [GitHub](https://github.com/amitdev101) at **@amitdev101**.
+
+---
+
+*Building reliable software. Exploring intelligent systems. Creating meaningful solutions.*
